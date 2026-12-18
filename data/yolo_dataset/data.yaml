@@ -1,0 +1,14 @@
+path: C:\Users\Ganesh\OneDrive\Desktop\miniproject\data\yolo_dataset
+train: images/train
+val: images/val
+nc: 9
+names:
+- tomato_early_blight
+- tomato_late_blight
+- potato_late_blight
+- rice_leaf_blast
+- corn_northern_leaf_blight
+- corn_common_rust
+- wheat_leaf_rust
+- cotton_bacterial_blight
+- healthy

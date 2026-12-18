@@ -1,0 +1,438 @@
+{
+  "diseases": {
+    "tomato_early_blight": {
+      "display_name": "Tomato Early Blight",
+      "crop": "Tomato",
+      "pathogen_type": "Fungal (Alternaria solani)",
+      "symptoms": "Dark brown concentric rings ('target spots') on older leaves, surrounded by yellow chlorotic halos.",
+      "visual_profile": {
+        "hue_range": [10, 28],
+        "lesion_color": "dark_brown_yellow_halo",
+        "severity_weight": 1.0
+      },
+      "eco_treatments": [
+        {
+          "name": "Bacillus subtilis (Serenade Opti / Bio-fungicide)",
+          "type": "Bio-pesticide (Microbial)",
+          "active_ingredient": "Bacillus subtilis strain QST 713",
+          "dosage_per_liter": "3.0 - 5.0 g/L",
+          "dosage_per_acre": "500 - 800 g/acre in 150-200 L water",
+          "application_method": "Foliar drone mist spray targeting lower & mid canopy",
+          "frequency": "Every 7-10 days at early symptom onset",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Neem Oil (Azadirachtin 1500 ppm) + Potassium Bicarbonate",
+          "type": "Botanical / Mineral Organic",
+          "active_ingredient": "Azadirachtin + KHCO3",
+          "dosage_per_liter": "3.0 ml Neem + 5.0 g KHCO3 per L",
+          "dosage_per_acre": "600 ml Neem + 1.0 kg KHCO3 per acre",
+          "application_method": "Evening drone foliar spray to avoid leaf scorch",
+          "frequency": "Every 7 days (max 4 applications)",
+          "pre_harvest_interval_days": 1,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Azoxystrobin 23% SC (Strobilurin - Low Dose Spot Spray)",
+        "dosage_per_liter": "1.0 ml/L",
+        "dosage_per_acre": "200 ml/acre (spot-spray only)",
+        "pre_harvest_interval_days": 7,
+        "eco_rating": 2,
+        "warning": "Use ONLY if severity > 35% and bio-controls fail. Rotate FRAC group 11 to prevent resistance."
+      },
+      "ipm_practices": [
+        "Use drone NDVI/RGB heatmaps to spot-spray only infected zones instead of whole-field spraying.",
+        "Switch from overhead sprinklers to drip irrigation to keep foliage dry.",
+        "Remove heavily infected lower leaves and practice 3-year non-solanaceous crop rotation."
+      ],
+      "sustainability_notes": "Bio-fungicides preserve beneficial soil fungi and pollinators; drone spot-spraying reduces chemical load by up to 70%."
+    },
+    "tomato_late_blight": {
+      "display_name": "Tomato Late Blight",
+      "crop": "Tomato",
+      "pathogen_type": "Oomycete (Phytophthora infestans)",
+      "symptoms": "Water-soaked pale green to dark brown/black lesions on leaves and stems with white mold under humid conditions.",
+      "visual_profile": {
+        "hue_range": [18, 45],
+        "lesion_color": "water_soaked_dark_olive",
+        "severity_weight": 1.3
+      },
+      "eco_treatments": [
+        {
+          "name": "Trichoderma viride + Pseudomonas fluorescens",
+          "type": "Bio-pesticide (Antagonistic Bio-control)",
+          "active_ingredient": "Trichoderma viride 1% WP + P. fluorescens",
+          "dosage_per_liter": "5.0 g/L each",
+          "dosage_per_acre": "1.0 kg/acre",
+          "application_method": "Preventive and early-stage drone foliar spray",
+          "frequency": "Every 5-7 days during cool, humid weather",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Copper Octanoate (Liquid Copper Soap - OMRI Organic)",
+          "type": "Low-Residue Mineral Fungicide",
+          "active_ingredient": "Copper octanoate 10%",
+          "dosage_per_liter": "2.5 ml/L",
+          "dosage_per_acre": "500 ml/acre",
+          "application_method": "Fine-droplet drone spray covering underside of leaves",
+          "frequency": "Every 7 days; avoid spraying before heavy rain",
+          "pre_harvest_interval_days": 1,
+          "eco_rating": 4,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Cymoxanil 8% + Mancozeb 64% WP",
+        "dosage_per_liter": "2.0 g/L",
+        "dosage_per_acre": "400 g/acre (targeted hot-spot spray)",
+        "pre_harvest_interval_days": 10,
+        "eco_rating": 2,
+        "warning": "High aquatic toxicity risk near water bodies. Maintain a 15 m buffer zone from streams."
+      },
+      "ipm_practices": [
+        "Monitor humidity > 80% and trigger preventive bio-sprays via drone alerts.",
+        "Destroy volunteer potato/tomato plants and infected crop debris immediately.",
+        "Increase plant spacing for better canopy airflow."
+      ],
+      "sustainability_notes": "Copper soap uses 80% less metallic copper than traditional Bordeaux mixture, minimizing soil copper buildup."
+    },
+    "potato_late_blight": {
+      "display_name": "Potato Late Blight",
+      "crop": "Potato",
+      "pathogen_type": "Oomycete (Phytophthora infestans)",
+      "symptoms": "Irregular dark brown/black patches at leaf tips and margins with pale yellow border.",
+      "visual_profile": {
+        "hue_range": [12, 35],
+        "lesion_color": "necrotic_black_brown",
+        "severity_weight": 1.3
+      },
+      "eco_treatments": [
+        {
+          "name": "Bacillus amyloliquefaciens + Seaweed Extract",
+          "type": "Bio-pesticide & Plant Immunity Booster",
+          "active_ingredient": "B. amyloliquefaciens strain D747",
+          "dosage_per_liter": "3.0 ml/L",
+          "dosage_per_acre": "600 ml/acre",
+          "application_method": "Drone ULV spray at dusk",
+          "frequency": "Every 7 days",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Copper Hydroxide (Low-Rate Organic)",
+          "type": "Mineral Fungicide",
+          "active_ingredient": "Copper hydroxide 53.8% DF",
+          "dosage_per_liter": "1.5 g/L",
+          "dosage_per_acre": "300 g/acre",
+          "application_method": "Targeted drone canopy spray",
+          "frequency": "Every 7-10 days (max 3 sprays/season)",
+          "pre_harvest_interval_days": 3,
+          "eco_rating": 3,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Mandipropamid 23.4% SC",
+        "dosage_per_liter": "0.8 ml/L",
+        "dosage_per_acre": "160 ml/acre (hot-spot only)",
+        "pre_harvest_interval_days": 14,
+        "eco_rating": 2,
+        "warning": "Reserve for severe canopy spread (>35%); avoid consecutive applications."
+      },
+      "ipm_practices": [
+        "Use certified disease-free seed tubers and hill soil properly to protect tubers.",
+        "Map infected clusters with drone GPS to isolate and treat early foci."
+      ],
+      "sustainability_notes": "Early drone detection stops rapid spore spread, preventing whole-field fungicide drenching."
+    },
+    "rice_leaf_blast": {
+      "display_name": "Rice Leaf Blast",
+      "crop": "Rice",
+      "pathogen_type": "Fungal (Magnaporthe oryzae)",
+      "symptoms": "Diamond- or spindle-shaped lesions with grayish-white centers and reddish-brown borders.",
+      "visual_profile": {
+        "hue_range": [12, 30],
+        "lesion_color": "spindle_gray_brown",
+        "severity_weight": 1.2
+      },
+      "eco_treatments": [
+        {
+          "name": "Pseudomonas fluorescens 1.5% WP",
+          "type": "Bio-pesticide (Rhizobacteria)",
+          "active_ingredient": "Pseudomonas fluorescens",
+          "dosage_per_liter": "5.0 g/L",
+          "dosage_per_acre": "1.0 kg/acre",
+          "application_method": "Drone foliar spray at tillering & panicle initiation",
+          "frequency": "Every 10 days",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Silicon Foliar Supplement + Neem Azadirachtin",
+          "type": "Nutrient Strengthening + Botanical",
+          "active_ingredient": "Orthosilicic acid + Azadirachtin 1%",
+          "dosage_per_liter": "2.0 ml Silicon + 2.5 ml Neem per L",
+          "dosage_per_acre": "400 ml Silicon + 500 ml Neem per acre",
+          "application_method": "Drone mist spray during morning hours",
+          "frequency": "Every 10-14 days",
+          "pre_harvest_interval_days": 2,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Tricyclazole 75% WP (Targeted Zone Spray)",
+        "dosage_per_liter": "0.6 g/L",
+        "dosage_per_acre": "120 g/acre",
+        "pre_harvest_interval_days": 21,
+        "eco_rating": 2,
+        "warning": "Strict 21-day pre-harvest interval; avoid drift into paddy fish habitats."
+      },
+      "ipm_practices": [
+        "Avoid excessive nitrogen fertilizer which increases leaf susceptibility.",
+        "Maintain continuous shallow flooding rather than intermittent drought stress.",
+        "Plant blast-resistant rice cultivars."
+      ],
+      "sustainability_notes": "Silicon + bio-control strengthens rice cell walls naturally and protects paddy aquatic biodiversity."
+    },
+    "corn_northern_leaf_blight": {
+      "display_name": "Corn Northern Leaf Blight",
+      "crop": "Corn (Maize)",
+      "pathogen_type": "Fungal (Exserohilum turcicum)",
+      "symptoms": "Long, cigar-shaped grayish-green to tan necrotic lesions along leaf veins.",
+      "visual_profile": {
+        "hue_range": [18, 36],
+        "lesion_color": "tan_cigar_lesions",
+        "severity_weight": 1.0
+      },
+      "eco_treatments": [
+        {
+          "name": "Trichoderma harzianum + Bacillus subtilis",
+          "type": "Bio-fungicide Consortium",
+          "active_ingredient": "T. harzianum + B. subtilis",
+          "dosage_per_liter": "4.0 g/L",
+          "dosage_per_acre": "800 g/acre",
+          "application_method": "High-clearance drone canopy spray",
+          "frequency": "Every 10 days from V8 to tasseling",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Cold-Pressed Neem + Garlic Extract Bio-Spray",
+          "type": "Botanical Antifungal",
+          "active_ingredient": "Azadirachtin + Allicin",
+          "dosage_per_liter": "4.0 ml/L",
+          "dosage_per_acre": "800 ml/acre",
+          "application_method": "Drone foliar spray targeting ear-leaf zone",
+          "frequency": "Every 7-10 days",
+          "pre_harvest_interval_days": 1,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Pyraclostrobin + Metconazole (Spot Treatment)",
+        "dosage_per_liter": "1.0 ml/L",
+        "dosage_per_acre": "200 ml/acre (affected strips only)",
+        "pre_harvest_interval_days": 14,
+        "eco_rating": 2,
+        "warning": "Apply only if lesions reach ear leaf prior to silking."
+      },
+      "ipm_practices": [
+        "Rotate corn with soybeans or legumes to break residue-borne inoculum.",
+        "Use conservation tillage with residue decomposition microbials."
+      ],
+      "sustainability_notes": "Drone-based prescription spraying avoids unnecessary treatment of tall corn fields."
+    },
+    "corn_common_rust": {
+      "display_name": "Corn Common Rust",
+      "crop": "Corn (Maize)",
+      "pathogen_type": "Fungal (Puccinia sorghi)",
+      "symptoms": "Small, elongated cinnamon-brown pustules scattered across both upper and lower leaf surfaces.",
+      "visual_profile": {
+        "hue_range": [8, 22],
+        "lesion_color": "rust_orange_brown",
+        "severity_weight": 0.9
+      },
+      "eco_treatments": [
+        {
+          "name": "Wettable Sulfur (Micronized Organic) or Neem Oil",
+          "type": "Mineral / Botanical",
+          "active_ingredient": "Elemental Sulfur 80% WDG",
+          "dosage_per_liter": "2.5 g/L",
+          "dosage_per_acre": "500 g/acre",
+          "application_method": "Drone spray during cool morning (<28°C)",
+          "frequency": "Every 10 days",
+          "pre_harvest_interval_days": 1,
+          "eco_rating": 4,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Bacillus pumilus QST 2808",
+          "type": "Bio-fungicide",
+          "active_ingredient": "Bacillus pumilus",
+          "dosage_per_liter": "3.0 ml/L",
+          "dosage_per_acre": "600 ml/acre",
+          "application_method": "Drone foliar spray",
+          "frequency": "Every 7-10 days",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Propiconazole 25% EC (Spot Spray)",
+        "dosage_per_liter": "1.0 ml/L",
+        "dosage_per_acre": "200 ml/acre",
+        "pre_harvest_interval_days": 14,
+        "eco_rating": 2,
+        "warning": "Rarely needed unless sweet corn or >35% leaf area infected before tasseling."
+      },
+      "ipm_practices": [
+        "Select rust-resistant maize hybrids.",
+        "Early planting avoids peak airborne urediniospore season."
+      ],
+      "sustainability_notes": "Most field corn tolerates <15% rust without yield loss; AI threshold prevents wasted spraying."
+    },
+    "wheat_leaf_rust": {
+      "display_name": "Wheat Leaf Rust",
+      "crop": "Wheat",
+      "pathogen_type": "Fungal (Puccinia triticina)",
+      "symptoms": "Circular orange-brown pustules primarily on upper leaf surfaces, turning black late in season.",
+      "visual_profile": {
+        "hue_range": [8, 24],
+        "lesion_color": "orange_rust_pustules",
+        "severity_weight": 1.1
+      },
+      "eco_treatments": [
+        {
+          "name": "Trichoderma asperellum + Humic Bio-stimulant",
+          "type": "Bio-fungicide",
+          "active_ingredient": "Trichoderma asperellum",
+          "dosage_per_liter": "4.0 g/L",
+          "dosage_per_acre": "800 g/acre",
+          "application_method": "Drone spray targeting flag leaf stage",
+          "frequency": "Every 10 days",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Potassium Silicate + Neem Oil Emulsion",
+          "type": "Mineral + Botanical",
+          "active_ingredient": "Potassium silicate + Azadirachtin",
+          "dosage_per_liter": "3.0 ml/L",
+          "dosage_per_acre": "600 ml/acre",
+          "application_method": "Drone mist spray",
+          "frequency": "Every 10-14 days",
+          "pre_harvest_interval_days": 1,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Tebuconazole 25.9% EC (Flag-Leaf Spot Protection)",
+        "dosage_per_liter": "1.0 ml/L",
+        "dosage_per_acre": "200 ml/acre",
+        "pre_harvest_interval_days": 21,
+        "eco_rating": 2,
+        "warning": "Protect flag leaf only when rust exceeds economic threshold (>20%)."
+      },
+      "ipm_practices": [
+        "Grow multi-gene rust-resistant wheat varieties.",
+        "Eliminate volunteer wheat bridges between seasons."
+      ],
+      "sustainability_notes": "Protecting the flag leaf via targeted drone passes preserves soil earthworms and reduces fungicide runoff."
+    },
+    "cotton_bacterial_blight": {
+      "display_name": "Cotton Bacterial Blight",
+      "crop": "Cotton",
+      "pathogen_type": "Bacterial (Xanthomonas citri pv. malvacearum)",
+      "symptoms": "Angular water-soaked spots bounded by leaf veins that turn dark brown/black ('angular leaf spot').",
+      "visual_profile": {
+        "hue_range": [14, 34],
+        "lesion_color": "angular_dark_brown",
+        "severity_weight": 1.15
+      },
+      "eco_treatments": [
+        {
+          "name": "Pseudomonas fluorescens + Bacillus subtilis",
+          "type": "Bio-bactericide",
+          "active_ingredient": "P. fluorescens + B. subtilis",
+          "dosage_per_liter": "5.0 g/L",
+          "dosage_per_acre": "1.0 kg/acre",
+          "application_method": "Drone canopy spray after rain events",
+          "frequency": "Every 7-10 days",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        },
+        {
+          "name": "Copper Oxychloride (Low-Dose Bio-Compatible) + Citric Acid",
+          "type": "Bactericidal Mineral",
+          "active_ingredient": "Copper oxychloride 50% WP",
+          "dosage_per_liter": "2.0 g/L",
+          "dosage_per_acre": "400 g/acre",
+          "application_method": "Spot drone spray on infected rows",
+          "frequency": "Every 10 days (max 2 sprays)",
+          "pre_harvest_interval_days": 5,
+          "eco_rating": 3,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": {
+        "name": "Kasugamycin 3% SL (Targeted Bactericide)",
+        "dosage_per_liter": "2.0 ml/L",
+        "dosage_per_acre": "400 ml/acre (hot-spot only)",
+        "pre_harvest_interval_days": 14,
+        "eco_rating": 3,
+        "warning": "Avoid antibiotic overuse; prefer bio-antagonists and acid-delinted seed."
+      },
+      "ipm_practices": [
+        "Plant acid-delinted, certified pathogen-free cotton seed.",
+        "Avoid field work when foliage is wet to prevent mechanical bacterial spread."
+      ],
+      "sustainability_notes": "Replacing broad-spectrum antibiotics with microbial antagonists prevents antimicrobial resistance in agriculture."
+    },
+    "healthy": {
+      "display_name": "Healthy Crop Canopy",
+      "crop": "General / Multi-crop",
+      "pathogen_type": "None (Healthy)",
+      "symptoms": "Uniform vibrant green chlorophyll coloration, intact leaf margins, no necrotic or chlorotic lesions.",
+      "visual_profile": {
+        "hue_range": [38, 88],
+        "lesion_color": "vibrant_green",
+        "severity_weight": 0.0
+      },
+      "eco_treatments": [
+        {
+          "name": "No Pesticide Required (Preventive Seaweed / Compost Tea Optional)",
+          "type": "Organic Bio-stimulant (Optional)",
+          "active_ingredient": "Ascophyllum nodosum extract",
+          "dosage_per_liter": "2.0 ml/L (optional)",
+          "dosage_per_acre": "400 ml/acre (optional)",
+          "application_method": "Routine drone scouting only — skip spraying",
+          "frequency": "Re-scan via drone every 10-14 days",
+          "pre_harvest_interval_days": 0,
+          "eco_rating": 5,
+          "pollinator_safe": true
+        }
+      ],
+      "targeted_chemical_fallback": null,
+      "ipm_practices": [
+        "Continue scheduled drone monitoring to catch early stress before visible outbreaks.",
+        "Maintain balanced organic compost, moisture monitoring, and beneficial insect habitats."
+      ],
+      "sustainability_notes": "Zero unnecessary pesticide application! Confirming healthy zones saves 100% of spray cost and protects ecosystem health."
+    }
+  }
+}

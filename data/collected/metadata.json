@@ -1,0 +1,34 @@
+[
+  {
+    "id": "4bd26927",
+    "filename": "20261218_174120_4bd26927_gg.jpg",
+    "original_name": "gg.jpg",
+    "crop": "Auto / Unknown",
+    "plot_id": "Plot-A1",
+    "altitude_m": 12.0,
+    "gps": "",
+    "notes": "",
+    "captured_at": "2026-12-18 17:41:22",
+    "width": 563,
+    "height": 740,
+    "last_detection": null
+  },
+  {
+    "id": "7b0ed541",
+    "filename": "20261218_174120_4bd26927_gg.jpg",
+    "original_name": "20261218_174120_4bd26927_gg.jpg",
+    "crop": "Auto / Unknown",
+    "plot_id": "Plot-A1",
+    "altitude_m": 15.0,
+    "gps": "",
+    "notes": "Imported from local folder",
+    "captured_at": "2026-12-18 17:41:22",
+    "last_detection": {
+      "disease_key": "potato_late_blight",
+      "disease_name": "Potato Late Blight",
+      "confidence_pct": 56.49,
+      "infected_area_pct": 12.9,
+      "severity": "Mild"
+    }
+  }
+]
